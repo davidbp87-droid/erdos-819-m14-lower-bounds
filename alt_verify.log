@@ -1,0 +1,4 @@
+N=196 overflow=0 collision_excess=5 score=100
+N=202 overflow=0 collision_excess=4 score=101
+N=222 overflow=0 collision_excess=3 score=102
+ALT VERIFY PASS

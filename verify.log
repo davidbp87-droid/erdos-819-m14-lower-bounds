@@ -1,0 +1,6 @@
+N=196 |A|=14 score=100 claimed=100
+N=202 |A|=14 score=101 claimed=101
+N=222 |A|=14 score=102 claimed=102
+plateau lower bounds 100/101/102 verified for N=196..224
+negative controls rejected as expected
+ALL CHECKS PASS
